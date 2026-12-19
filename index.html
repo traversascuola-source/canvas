@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slide didattiche — Gli algoritmi</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --ink: #171717;
+    --muted: #666666;
+    --line: #e5e5e5;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+  }
+  main {
+    width: 100%;
+    max-width: 720px;
+  }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 12px;
+  }
+  h1 {
+    font-size: clamp(40px, 7vw, 58px);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+    margin: 0 0 12px;
+  }
+  .subtitle {
+    font-size: 19px;
+    color: var(--muted);
+    line-height: 1.45;
+    margin: 0 0 36px;
+  }
+  .grid {
+    display: grid;
+    gap: 14px;
+  }
+  .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 24px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s, background 0.15s, transform 0.15s;
+  }
+  .card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+  .card.primary {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .card strong {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 3px;
+  }
+  .card span {
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .arrow {
+    font-size: 20px;
+    color: var(--accent);
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  footer {
+    margin-top: 28px;
+    font-size: 13px;
+    color: #999999;
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Informatica · Classe 1ª Superiore</p>
+  <h1>Algoritmi</h1>
+  <p class="subtitle">Materiale introduttivo sul concetto di algoritmo: scegli la versione interattiva da proiettare oppure scarica il PDF o il sorgente Marp.</p>
+  <div class="grid">
+    <a class="card primary" href="algoritmi.html">
+      <div>
+        <strong>Slide interattive (HTML)</strong>
+        <span>16 slide con attività, quiz, simulatore del robot, debugger e note docente (tasto N)</span>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="card" href="algoritmi.pdf">
+      <div>
+        <strong>Versione statica (PDF)</strong>
+        <span>16 pagine 16:9 pronte da stampare o condividere</span>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="card" href="algoritmi.md">
+      <div>
+        <strong>Sorgente Marp (Markdown)</strong>
+        <span>File sorgente modificabile con Marp</span>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+  <footer>traversascuola-source · canvas</footer>
+</main>
+</body>
+</html>
